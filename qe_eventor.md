@@ -9,4 +9,5 @@ _faze sbirani informaci_
 
 ## ...
 Jak ? API / nebo XML import a export ?
- 
+* API (potrebuje APIKey)
+* XML - IOFv3
