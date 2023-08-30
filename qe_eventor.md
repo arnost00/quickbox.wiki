@@ -18,7 +18,7 @@
 * Nyni je mozno dale s zavodem pracovat, umoznuje :
    * Import udaju o zavodnikovi pres  `File` -> `Import` -> `Import CSV (key is Iof ID)`
    * Export XML startovek pro Eventor
-   * Tisky (doporucuji na 1 sloupec). Pro spravne tisky startovek je nutne pridat upravene reporty (_tady bude odkaz_)
+   * Tisky (doporucuji na 1 sloupec). Pro spravne tisky startovek (tyka se hlavne WMOC, WC i WMTBOC je skoro nepotrebuji) je nutne pridat upravene reporty - [wmoc2023_custom_reports.zip](https://github.com/arnost00/quickbox/files/12472079/wmoc2023_custom_reports.zip)
 
 
 ## Odkazy
