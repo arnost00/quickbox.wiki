@@ -1,4 +1,5 @@
 # QE wiki
 
 * [[Eventor|qe_eventor]] 
-* [[QE3 Windows|qe3_winrun]]
+* [[VAK Stafet|qe_relay_vak]]
+* [[Trat per zavodnik|qr_course_per_runner]]
